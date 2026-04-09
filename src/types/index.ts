@@ -22,13 +22,18 @@ export interface GenerateRequest {
   recipientLevel?: string;
 }
 
+export type BlogCategory = "写作技巧" | "模板" | "岗位指南";
+
 export interface BlogPost {
   slug: string;
   title: string;
   description: string;
   content: string;
   date: string;
+  updatedAt?: string;
   keywords: string[];
+  category: BlogCategory;
+  readingTime: number; // minutes
 }
 
 export const JOB_ROLE_LABELS: Record<JobRole, { zh: string; en: string }> = {

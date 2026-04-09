@@ -7,6 +7,9 @@ export const blogPosts: BlogPost[] = [
     description:
       "详细讲解工作周报的写作方法、结构模板和常见误区，以及如何用 AI 工具 30 秒完成周报。",
     date: "2025-01-01",
+    updatedAt: "2025-04-01",
+    category: "写作技巧",
+    readingTime: 6,
     keywords: ["周报怎么写", "工作周报", "周报写作技巧", "周报模板"],
     content: `
 # 工作周报怎么写？2025 年最全指南
@@ -124,6 +127,9 @@ export const blogPosts: BlogPost[] = [
     description:
       "收录程序员、产品经理、运营、市场等 10 个岗位的周报模板，可直接复制使用。",
     date: "2025-01-02",
+    updatedAt: "2025-04-01",
+    category: "模板",
+    readingTime: 4,
     keywords: ["周报模板", "工作周报模板", "周报范文", "周报格式"],
     content: `
 # 2025 最新工作周报模板大全
@@ -216,6 +222,9 @@ export const blogPosts: BlogPost[] = [
     description:
       "专为程序员/开发者准备的周报写作指南，教你写出让技术经理和 HR 都满意的周报。",
     date: "2025-01-03",
+    updatedAt: "2025-04-01",
+    category: "岗位指南",
+    readingTime: 5,
     keywords: ["程序员周报", "开发者周报", "技术周报怎么写", "程序员工作总结"],
     content: `
 # 程序员工作周报怎么写？
