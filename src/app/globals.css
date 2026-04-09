@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900;
+  }
+}
+
+/* Markdown output styles */
+.markdown-output h1 {
+  @apply text-2xl font-bold mt-6 mb-3;
+}
+.markdown-output h2 {
+  @apply text-xl font-semibold mt-5 mb-2 text-gray-800;
+}
+.markdown-output h3 {
+  @apply text-lg font-medium mt-4 mb-2;
+}
+.markdown-output p {
+  @apply my-2 leading-relaxed;
+}
+.markdown-output ul {
+  @apply list-disc pl-6 my-2 space-y-1;
+}
+.markdown-output ol {
+  @apply list-decimal pl-6 my-2 space-y-1;
+}
+.markdown-output li {
+  @apply leading-relaxed;
+}
+.markdown-output strong {
+  @apply font-semibold;
+}
+.markdown-output hr {
+  @apply my-4 border-gray-200;
+}
+.markdown-output blockquote {
+  @apply border-l-4 border-gray-300 pl-4 italic text-gray-600 my-3;
+}
+.markdown-output table {
+  @apply w-full border-collapse my-4 text-sm;
+}
+.markdown-output th {
+  @apply border border-gray-300 px-3 py-2 bg-gray-50 font-semibold text-left;
+}
+.markdown-output td {
+  @apply border border-gray-300 px-3 py-2;
+}
+.markdown-output pre {
+  @apply bg-gray-50 border border-gray-200 rounded-lg p-4 overflow-x-auto my-3;
+}
+.markdown-output code {
+  @apply bg-gray-100 px-1 py-0.5 rounded text-sm font-mono;
+}
+.markdown-output pre code {
+  @apply bg-transparent p-0;
+}
+
+/* Typing cursor animation */
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+.typing-cursor::after {
+  content: "▊";
+  animation: blink 1s infinite;
+  @apply text-blue-500 ml-0.5;
+}
